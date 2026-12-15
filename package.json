@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
-  "author": "vincent994200691",
+  "author": "Larchas",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vincent994200691/dsh-miku-theme.git"
+    "url": "git+https://github.com/Larchas/dsh-miku-theme.git"
   },
-  "homepage": "https://github.com/vincent994200691/dsh-miku-theme#readme",
+  "homepage": "https://github.com/Larchas/dsh-miku-theme#readme",
   "bugs": {
-    "url": "https://github.com/vincent994200691/dsh-miku-theme/issues"
+    "url": "https://github.com/Larchas/dsh-miku-theme/issues"
   },
   "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "theme", "hatsune-miku", "sticker"],
   "engines": { "node": ">=20" },

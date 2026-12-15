@@ -28,7 +28,7 @@ Windows / web 端。自用为主，不保证跟 DSH 的每个版本都兼容。
 **从 GitHub**：
 
 ```sh
-dsh plugin --profile desktop add github:vincent994200691/dsh-miku-theme
+dsh plugin --profile desktop add github:Larchas/dsh-miku-theme
 ```
 
 ## 素材
