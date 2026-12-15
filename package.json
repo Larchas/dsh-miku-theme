@@ -1,0 +1,32 @@
+{
+  "name": "dsh-miku-theme",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "author": "vincent994200691",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vincent994200691/dsh-miku-theme.git"
+  },
+  "homepage": "https://github.com/vincent994200691/dsh-miku-theme#readme",
+  "bugs": {
+    "url": "https://github.com/vincent994200691/dsh-miku-theme/issues"
+  },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "theme", "hatsune-miku", "sticker"],
+  "engines": { "node": ">=20" },
+  "type": "module",
+  "description": "初音主题：浅青配色、每日头像、报错贴纸、下载进度、场景表情包",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./assets/*": "./assets/*"
+  },
+  "files": ["lib", "assets", "cordis.patch.yml"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
