@@ -15,7 +15,7 @@
   "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "theme", "hatsune-miku", "sticker"],
   "engines": { "node": ">=20" },
   "type": "module",
-  "description": "初音主题：浅青配色、每日头像、报错贴纸、下载进度、场景表情包",
+  "description": "初音主题：浅青配色、报错贴纸、下载进度、场景表情包",
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",

@@ -1,6 +1,6 @@
 # dsh-miku-theme
 
-给 DeepSeek Harness 的初音主题。一套浅青配色，加上四个小功能。
+给 DeepSeek Harness 的初音主题。一套浅青配色，加上几个小功能。
 
 Windows / web 端。自用为主，不保证跟 DSH 的每个版本都兼容。
 
@@ -9,7 +9,6 @@ Windows / web 端。自用为主，不保证跟 DSH 的每个版本都兼容。
 | 功能 | 说明 |
 |---|---|
 | 配色 | 覆盖 `--dsw-alias-*` 和侧栏的 `--dsw-specific-sidebar-fill`，主区 `#E9F7F7`、侧栏 `#CBE9E8` |
-| 头像 | AI 那一侧的每条消息前面加一个圆形头像，80 张按日期轮换，同一天不变 |
 | 报错贴纸 | 工具失败时右下角浮出一条，点一下复制 `name / code / reason`，8 秒后消失 |
 | 下载进度 | 命令里认得出 curl / wget / yt-dlp 这类下载时，显示「20M/120M」 |
 | 表情包 | 用户消息命中七个场景（懂了 / 收工 / 跑通 / 破案 / 夸赞 / 问好 / 晚安）时，在回复末尾贴一张；宿主侧模型复核后再发 |
@@ -33,7 +32,7 @@ dsh plugin --profile desktop add github:Larchas/dsh-miku-theme
 
 ## 素材
 
-`assets/avatars/` 80 张、`assets/stickers/<场景>/` 若干张。
+`assets/stickers/<场景>/` 若干张。
 
 素材来自 B站 UP 主 **miratsu_米达达**（<https://space.bilibili.com/3546769371695776>）。作者声明：在不损害作者形象且不用于商业用途的情况下，可以自由使用其作品。版权归原作者所有，本仓库仅作个人非商业使用；二次分发请遵守原作者的声明。
 
